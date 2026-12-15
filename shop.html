@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>SHOP | MOOA</title>
+  </head>
+
+  <body>
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header class="header">
+      <!-- ハンバーガーメニュー -->
+
+      <button
+        type="button"
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="header-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./shop.html" aria-current="page">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#">
+          <img src="./images/6122.png" alt="アカウント" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#shop-items">
+          <img src="./images/1320.png" alt="商品一覧" />
+        </a>
+        <a href="./cart.html">
+          <img src="./images/1483.png" alt="カート" />
+        </a>
+      </div>
+    </header>
+
+    <!-- =========================
+         MAIN
+    ========================= -->
+
+    <main class="shop-page">
+      <!-- ページタイトル -->
+
+      <section class="shop-heading">
+        <h1>SHOP</h1>
+        <p>商品一覧</p>
+      </section>
+
+      <!-- パンくずリスト -->
+
+      <div class="shop-breadcrumb">
+        <a href="./index.html">HOME</a>
+        <span> / </span>
+        <span>SHOP</span>
+      </div>
+
+      <!-- カテゴリー -->
+
+      <section class="shop-category">
+        <div class="shop-category-list">
+          <button
+            type="button"
+            class="shop-filter active"
+            data-category="all"
+            aria-pressed="true"
+          >
+            ALL
+          </button>
+
+          <button
+            type="button"
+            class="shop-filter"
+            data-category="living"
+            aria-pressed="false"
+          >
+            LIVING
+          </button>
+
+          <button
+            type="button"
+            class="shop-filter"
+            data-category="dining"
+            aria-pressed="false"
+          >
+            DINING
+          </button>
+
+          <button
+            type="button"
+            class="shop-filter"
+            data-category="toilet"
+            aria-pressed="false"
+          >
+            TOILET
+          </button>
+
+          <button
+            type="button"
+            class="shop-filter"
+            data-category="care"
+            aria-pressed="false"
+          >
+            CARE
+          </button>
+
+          <button
+            type="button"
+            class="shop-filter"
+            data-category="toy"
+            aria-pressed="false"
+          >
+            TOY
+          </button>
+        </div>
+      </section>
+
+      <!-- 商品一覧 -->
+
+      <section class="shop-products" id="shop-items">
+        <!-- 商品数・並び替え -->
+
+        <div class="shop-toolbar">
+          <div class="shop-item-count">
+            <h2 id="category-title">ALL ITEMS</h2>
+            <p id="item-count" aria-live="polite">6 items</p>
+          </div>
+
+          <div class="shop-sort">
+            <select id="sort-select" aria-label="商品の並び替え">
+              <option value="default">おすすめ順</option>
+              <option value="low">価格の安い順</option>
+              <option value="high">価格の高い順</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 商品リスト -->
+
+        <div class="shop-product-list">
+          <!-- 01 キャットタワー -->
+
+          <article
+            class="shop-product-item"
+            data-category="living"
+            data-price="24800"
+          >
+            <a href="./product.html?id=cattower">
+              <div class="product-image">
+                <img
+                  src="./images/cattower.png"
+                  alt="キャットタワー"
+                  class="img-main"
+                />
+
+                <img
+                  src="./images/hovercat.png"
+                  alt="キャットタワー使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+
+              <p class="shop-product-category">LIVING</p>
+              <h3>キャットタワー（グレー）</h3>
+              <p class="shop-price">￥24,800</p>
+            </a>
+          </article>
+
+          <!-- 02 フードボウル -->
+
+          <article
+            class="shop-product-item"
+            data-category="dining"
+            data-price="4980"
+          >
+            <a href="./product.html?id=food">
+              <div class="product-image">
+                <img
+                  src="./images/food.png"
+                  alt="フードボウルセット"
+                  class="img-main"
+                />
+
+                <img
+                  src="./images/hoverfood.png"
+                  alt="フードボウル使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+
+              <p class="shop-product-category">DINING</p>
+              <h3>フードボウルセット</h3>
+              <p class="shop-price">￥4,980</p>
+            </a>
+          </article>
+
+          <!-- 03 ペットベッド -->
+
+          <article
+            class="shop-product-item"
+            data-category="living"
+            data-price="3980"
+          >
+            <a href="./product.html?id=bed">
+              <div class="product-image">
+                <img
+                  src="./images/bet.png"
+                  alt="ペットベッド"
+                  class="img-main"
+                />
+
+                <img
+                  src="./images/hoverbet.png"
+                  alt="ペットベッド使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+
+              <p class="shop-product-category">LIVING</p>
+              <h3>ペットベッド（グレー）</h3>
+              <p class="shop-price">￥3,980</p>
+            </a>
+          </article>
+
+          <!-- 04 猫トイレ -->
+
+          <article
+            class="shop-product-item"
+            data-category="toilet"
+            data-price="9800"
+          >
+            <a href="./product.html?id=toilet">
+              <div class="product-image">
+                <img
+                  src="./images/cattoilet.png"
+                  alt="猫トイレ"
+                  class="img-main"
+                />
+
+                <img
+                  src="./images/hovertoilet.png"
+                  alt="猫トイレ使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+
+              <p class="shop-product-category">TOILET</p>
+              <h3>猫トイレ（ホワイト）</h3>
+              <p class="shop-price">￥9,800</p>
+            </a>
+          </article>
+
+          <!-- 05 グルーミングブラシ -->
+
+          <article
+            class="shop-product-item"
+            data-category="care"
+            data-price="2980"
+          >
+            <a href="./product.html?id=brush">
+              <div class="product-image">
+                <img
+                  src="./images/brush.png"
+                  alt="グルーミングブラシ"
+                  class="img-main"
+                />
+
+                <img
+                  src="./images/hoverbrush.png"
+                  alt="ブラシ使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+
+              <p class="shop-product-category">CARE</p>
+              <h3>グルーミングブラシ</h3>
+              <p class="shop-price">￥2,980</p>
+            </a>
+          </article>
+
+          <!-- 06 猫じゃらし -->
+
+          <article
+            class="shop-product-item"
+            data-category="toy"
+            data-price="1280"
+          >
+            <a href="./product.html?id=toy">
+              <div class="product-image">
+                <img
+                  src="./images/toy (2).png"
+                  alt="猫じゃらし"
+                  class="img-main"
+                />
+
+                <img
+                  src="./images/hovertoy.png"
+                  alt="猫じゃらし使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+
+              <p class="shop-product-category">TOY</p>
+              <h3>猫じゃらし（グレー）</h3>
+              <p class="shop-price">￥1,280</p>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+
+        <p>猫と暮らす、心地よい余白。</p>
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-sns">
+        <a href="#">
+          <img src="./images/insta icon.png" alt="Instagram" />
+        </a>
+
+        <a href="#">
+          <img src="./images/x icon.png" alt="X" />
+        </a>
+
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+
+        <a href="#">
+          <img src="./images/yajirushi.png" alt="ページ上部へ" />
+        </a>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="./js/shop.js"></script>
+    <script src="./js/common.js"></script>
+  </body>
+</html>

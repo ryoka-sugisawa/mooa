@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>PRODUCT | MOOA</title>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header class="header">
+      <!-- ハンバーガーメニュー -->
+
+      <button
+        type="button"
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="header-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#">
+          <img src="./images/6122.png" alt="アカウント" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="./shop.html">
+          <img src="./images/1320.png" alt="商品を探す" />
+        </a>
+        <a href="./cart.html">
+          <img src="./images/1483.png" alt="カート" />
+        </a>
+      </div>
+    </header>
+
+    <main class="detail-page">
+      <!-- パンくずリスト -->
+
+      <div class="detail-breadcrumb">
+        <a href="./index.html">HOME</a>
+        <span> / </span>
+        <a href="./shop.html">SHOP</a>
+        <span> / </span>
+        <span id="breadcrumb-name">PRODUCT</span>
+      </div>
+
+      <!-- 商品詳細 -->
+
+      <section class="detail-inner">
+        <!-- 商品画像 -->
+
+        <div class="detail-gallery">
+          <div class="detail-main-image">
+            <img id="main-image" src="./images/cattower.png" alt="商品画像" />
+          </div>
+
+          <div class="detail-thumbnails" id="thumbnails"></div>
+        </div>
+
+        <!-- 商品情報 -->
+
+        <div class="detail-info">
+          <p class="detail-category" id="product-category"></p>
+
+          <h1 id="product-name"></h1>
+
+          <p class="detail-price">
+            <span id="product-price"></span>
+            <span class="detail-tax">税込</span>
+          </p>
+
+          <div class="detail-description">
+            <h2 id="product-copy"></h2>
+            <p id="product-description"></p>
+          </div>
+
+          <!-- カラー -->
+
+          <div class="detail-color">
+            <p class="detail-label">COLOR / カラー</p>
+
+            <div class="detail-color-item">
+              <span id="color-swatch"></span>
+              <p id="product-color"></p>
+            </div>
+          </div>
+
+          <!-- 数量 -->
+
+          <div class="detail-quantity">
+            <p class="detail-label">QUANTITY / 数量</p>
+
+            <div class="quantity-control">
+              <button type="button" id="minus-btn" aria-label="数量を減らす">
+                −
+              </button>
+
+              <span id="quantity">1</span>
+
+              <button type="button" id="plus-btn" aria-label="数量を増やす">
+                ＋
+              </button>
+            </div>
+          </div>
+
+          <!-- カートボタン -->
+
+          <button type="button" class="detail-cart-btn" id="add-cart">
+            ADD TO CART
+            <span>カートに追加する</span>
+          </button>
+
+          <!-- お気に入り -->
+
+          <button
+            type="button"
+            class="detail-favorite-btn"
+            id="favorite-btn"
+            aria-pressed="false"
+          >
+            ♡ お気に入りに追加
+          </button>
+
+          <p class="detail-message" id="detail-message" aria-live="polite"></p>
+
+          <p class="detail-demo-note">
+            ※こちらは架空のECサイトです。実際の購入はできません。
+          </p>
+        </div>
+      </section>
+
+      <!-- 商品の特徴 -->
+
+      <section class="detail-spec">
+        <h2>PRODUCT DETAILS</h2>
+        <p class="detail-subtitle">商品の特徴</p>
+
+        <ul id="product-features"></ul>
+      </section>
+
+      <!-- 関連商品 -->
+
+      <section class="detail-related">
+        <h2>RELATED ITEMS</h2>
+        <p class="detail-subtitle">関連商品</p>
+
+        <div class="detail-related-list" id="related-list"></div>
+
+        <a href="./shop.html" class="detail-back-btn"> VIEW ALL ITEMS → </a>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+        <p>猫と暮らす、心地よい余白。</p>
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-sns">
+        <a href="#">
+          <img src="./images/insta icon.png" alt="Instagram" />
+        </a>
+        <a href="#">
+          <img src="./images/x icon.png" alt="X" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#">
+          <img src="./images/yajirushi.png" alt="ページ上部へ" />
+        </a>
+      </div>
+    </footer>
+
+    <script src="./js/product.js"></script>
+    <script src="./js/common.js"></script>
+  </body>
+</html>

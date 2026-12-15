@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>FAVORITES | MOOA</title>
+  </head>
+
+  <body>
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header class="header">
+      <!-- ハンバーガーメニュー -->
+
+      <button
+        type="button"
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="header-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#">
+          <img src="./images/6122.png" alt="アカウント" />
+        </a>
+        <a href="./favorites.html" aria-current="page">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="./shop.html">
+          <img src="./images/1320.png" alt="商品を探す" />
+        </a>
+        <a href="./cart.html">
+          <img src="./images/1483.png" alt="カート" />
+        </a>
+      </div>
+    </header>
+
+    <!-- =========================
+         MAIN
+    ========================= -->
+
+    <main class="favorites-page">
+      <!-- ページタイトル -->
+
+      <section class="shop-heading">
+        <h1>FAVORITES</h1>
+        <p>お気に入り</p>
+      </section>
+
+      <!-- パンくずリスト -->
+
+      <div class="shop-breadcrumb">
+        <a href="./index.html">HOME</a>
+        <span> / </span>
+        <span>FAVORITES</span>
+      </div>
+
+      <div class="favorites-container">
+        <!-- お気に入りが空の場合 -->
+
+        <section class="favorites-empty" id="favorites-empty" hidden>
+          <img src="./images/8760.png" alt="" />
+
+          <h2>YOUR FAVORITES IS EMPTY</h2>
+
+          <p>
+            お気に入りの商品はまだありません。<br />
+            あなたと愛猫にぴったりのアイテムを見つけてください。
+          </p>
+
+          <a href="./shop.html" class="favorites-back-btn"> SHOP NOW → </a>
+        </section>
+
+        <!-- お気に入り一覧 -->
+
+        <section id="favorites-content" hidden>
+          <div class="favorites-heading">
+            <h2>MY FAVORITES</h2>
+            <p id="favorites-count" aria-live="polite"></p>
+          </div>
+
+          <div class="favorites-list" id="favorites-list"></div>
+
+          <a href="./shop.html" class="favorites-back-btn">
+            VIEW ALL ITEMS →
+          </a>
+        </section>
+      </div>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+        <p>猫と暮らす、心地よい余白。</p>
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-sns">
+        <a href="#">
+          <img src="./images/insta icon.png" alt="Instagram" />
+        </a>
+        <a href="#">
+          <img src="./images/x icon.png" alt="X" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#">
+          <img src="./images/yajirushi.png" alt="ページ上部へ" />
+        </a>
+      </div>
+    </footer>
+
+    <script src="./js/favorites.js"></script>
+    <script src="./js/common.js"></script>
+  </body>
+</html>

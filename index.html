@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <title>MOOA 暮らしに馴染む、韓国モダンな猫用品</title>
+  </head>
+  <body>
+    <header class="header">
+      <!-- ハンバーガーメニュー -->
+
+      <button
+        type="button"
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="header-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="logo" />
+        </a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="#"><img src="./images/6122.png" alt="アカウント" /></a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#"><img src="images/1320.png" alt="検索" /></a>
+        <a href="./cart.html">
+          <img src="./images/1483.png" alt="カート" />
+        </a>
+      </div>
+    </header>
+    <main>
+      <!-- MAIN VISUAL -->
+
+      <section class="mv">
+        <div class="mv-images">
+          <img src="./images/header.png" alt="メイン1" />
+
+          <img src="./images/mv2.png" alt="メイン2" />
+
+          <img src="./images/mv3.png" alt="メイン3" />
+
+          <img src="./images/mv4.png" alt="メイン4" />
+        </div>
+
+        <!-- スマホ専用メイン画像 -->
+
+        <div class="mv-sp">
+          <img src="./images/mv-sp.png" alt="猫と暮らす、心地よい余白。" />
+        </div>
+
+        <div class="mv-content">
+          <a href="./shop.html" class="btn"> SHOP NOW ➡ </a>
+        </div>
+      </section>
+      <!-- aboutmooa -->
+      <section class="about fade-in">
+        <div class="about-content">
+          <a href="./about.html"> ABOUT MOOA ➡ </a>
+        </div>
+        <div class="about-image">
+          <img src="./images/about (2).png" alt="猫とMOOAの暮らし" />
+        </div>
+      </section>
+
+      <!-- SHOP　BY　CATEGORY -->
+      <section class="category fade-in">
+        <div class="section-title">
+          <h2>SHOP BY CATEGORY</h2>
+          <p>カテゴリーから探す</p>
+        </div>
+        <a href="./shop.html" class="view-all"> VIEW ALL ➡ </a>
+        <div class="category-slider">
+          <div class="category-list">
+            <!-- 1周目 -->
+            <a href="./shop.html?category=living" class="category-item1">
+              <img src="./images/living.png" alt="リビング" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a href="./shop.html?category=dining" class="category-item2">
+              <img src="./images/dining.png" alt="ダイニング" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a href="./shop.html?category=toilet" class="category-item3">
+              <img src="./images/toilet.png" alt="トイレ" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a href="./shop.html?category=care" class="category-item4">
+              <img src="./images/care.png" alt="ケア" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a href="./shop.html?category=toy" class="category-item5">
+              <img src="./images/toy.png" alt="おもちゃ" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <!-- 2周目：ループ用 -->
+
+            <a
+              href="./shop.html?category=living"
+              class="category-item1"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+              <img src="./images/living.png" alt="" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a
+              href="./shop.html?category=dining"
+              class="category-item2"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+              <img src="./images/dining.png" alt="" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a
+              href="./shop.html?category=toilet"
+              class="category-item3"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+              <img src="./images/toilet.png" alt="" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a
+              href="./shop.html?category=care"
+              class="category-item4"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+              <img src="./images/care.png" alt="" />
+              <h3>商品を見る ➡</h3>
+            </a>
+
+            <a
+              href="./shop.html?category=toy"
+              class="category-item5"
+              aria-hidden="true"
+              tabindex="-1"
+            >
+              <img src="./images/toy.png" alt="" />
+              <h3>商品を見る ➡</h3>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- BESTSELLERS -->
+      <section class="products fade-in">
+        <div class="section-title">
+          <h2>BEST SELLERS</h2>
+          <p>人気商品</p>
+        </div>
+        <a href="./shop.html" class="products-view-all"> VIEW ALL ➡ </a>
+        <div class="product-list">
+          <!-- キャットタワー -->
+          <article class="product-item">
+            <a href="./product.html?id=cattower">
+              <div class="product-image">
+                <img
+                  src="./images/cattower.png"
+                  alt="キャットタワー"
+                  class="img-main"
+                />
+                <img
+                  src="./images/hovercat.png"
+                  alt="キャットタワー使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+              <h3>キャットタワー(グレー)</h3>
+              <p>￥24,800</p>
+            </a>
+          </article>
+
+          <!-- フードボウル -->
+          <article class="product-item">
+            <a href="./product.html?id=food">
+              <div class="product-image">
+                <img
+                  src="./images/food.png"
+                  alt="フードボウルセット"
+                  class="img-main"
+                />
+                <img
+                  src="./images/hoverfood.png"
+                  alt="フードボウル使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+              <h3>フードボウルセット</h3>
+              <p>￥4,980</p>
+            </a>
+          </article>
+
+          <!-- ペットベッド -->
+          <article class="product-item">
+            <a href="./product.html?id=bed">
+              <div class="product-image">
+                <img
+                  src="./images/bet.png"
+                  alt="ペットベッド"
+                  class="img-main"
+                />
+                <img
+                  src="./images/hoverbet.png"
+                  alt="ペットベッド使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+              <h3>ペットベット(グレー)</h3>
+              <p>￥3,980</p>
+            </a>
+          </article>
+
+          <!-- 猫トイレ -->
+          <article class="product-item">
+            <a href="./product.html?id=toilet">
+              <div class="product-image">
+                <img
+                  src="./images/cattoilet.png"
+                  alt="猫トイレ"
+                  class="img-main"
+                />
+                <img
+                  src="./images/hovertoilet.png"
+                  alt="猫トイレ使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+              <h3>猫トイレ(ホワイト)</h3>
+              <p>￥9,800</p>
+            </a>
+          </article>
+
+          <!-- グルーミングブラシ -->
+          <article class="product-item">
+            <a href="./product.html?id=brush">
+              <div class="product-image">
+                <img
+                  src="./images/brush.png"
+                  alt="グルーミングブラシ"
+                  class="img-main"
+                />
+                <img
+                  src="./images/hoverbrush.png"
+                  alt="ブラシ使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+              <h3>グルーミングブラシ</h3>
+              <p>￥2,980</p>
+            </a>
+          </article>
+
+          <!-- 猫じゃらし -->
+          <article class="product-item">
+            <a href="./product.html?id=toy">
+              <div class="product-image">
+                <img
+                  src="./images/toy (2).png"
+                  alt="猫じゃらし"
+                  class="img-main"
+                />
+                <img
+                  src="./images/hovertoy.png"
+                  alt="猫じゃらし使用イメージ"
+                  class="img-hover"
+                />
+              </div>
+              <h3>猫じゃらし(グレー)</h3>
+              <p>￥1,280</p>
+            </a>
+          </article>
+        </div>
+      </section>
+      <!-- CREATE YOUR CAT SPACE -->
+
+      <section class="coordinate fade-in">
+        <div class="coordinate-image">
+          <img src="./images/cordinate.png" alt="猫との暮らし" />
+        </div>
+
+        <a href="./shop.html" class="coordinate-btn">
+          コーディネートを見る ➜
+        </a>
+      </section>
+      <!-- insta -->
+      <section class="instagram fade-in">
+        <div class="instagram-title">
+          <p>@MOOA.CAT</p>
+          <span>Instagramで最新情報をcheck</span>
+          <a href="#">
+            <img src="./images/insta icon.png" alt="instagram" />
+          </a>
+        </div>
+        <div class="instagram-list">
+          <a href="#">
+            <img src="./images/insta cat tower.png" alt="insta" />
+          </a>
+          <a href="#">
+            <img src="./images/insta food.png" alt="insta" />
+          </a>
+          <a href="#">
+            <img src="./images/insta toilet.png" alt="insta" />
+          </a>
+          <a href="#">
+            <img src="./images/insta bet.png" alt="insta" />
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="#">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+        <p>猫と暮らす、心地よい余白。</p>
+      </div>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="footer-sns">
+        <a href="#">
+          <img src="./images/insta icon.png" alt="insta" />
+        </a>
+        <a href="#">
+          <img src="./images/x icon.png" alt="x" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#">
+          <img src="./images/yajirushi.png" alt="➡" />
+        </a>
+      </div>
+    </footer>
+    <script>
+      const fadeElements = document.querySelectorAll(".fade-in");
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.1,
+          }
+        );
+
+        fadeElements.forEach((element) => {
+          observer.observe(element);
+        });
+      } else {
+        fadeElements.forEach((element) => {
+          element.classList.add("show");
+        });
+      }
+    </script>
+    <script>
+      const filters = document.querySelectorAll(".shop-filter");
+      const productList = document.querySelector(".shop-product-list");
+      const items = Array.from(document.querySelectorAll(".shop-product-item"));
+
+      const categoryTitle = document.getElementById("category-title");
+      const itemCount = document.getElementById("item-count");
+      const sortSelect = document.getElementById("sort-select");
+
+      // カテゴリーの絞り込み
+      function filterProducts(category) {
+        let count = 0;
+
+        filters.forEach((button) => {
+          const isActive = button.dataset.category === category;
+
+          button.classList.toggle("active", isActive);
+          button.setAttribute("aria-pressed", isActive);
+        });
+
+        items.forEach((item) => {
+          const isVisible =
+            category === "all" || item.dataset.category === category;
+
+          item.hidden = !isVisible;
+
+          if (isVisible) {
+            count++;
+          }
+        });
+
+        categoryTitle.textContent =
+          category === "all" ? "ALL ITEMS" : category.toUpperCase();
+
+        itemCount.textContent = count + (count === 1 ? " item" : " items");
+      }
+
+      // カテゴリーボタン
+      filters.forEach((button) => {
+        button.addEventListener("click", () => {
+          filterProducts(button.dataset.category);
+        });
+      });
+
+      // 価格の並び替え
+      sortSelect.addEventListener("change", () => {
+        const sortedItems = [...items];
+
+        if (sortSelect.value === "low") {
+          sortedItems.sort(
+            (a, b) => Number(a.dataset.price) - Number(b.dataset.price)
+          );
+        } else if (sortSelect.value === "high") {
+          sortedItems.sort(
+            (a, b) => Number(b.dataset.price) - Number(a.dataset.price)
+          );
+        }
+
+        sortedItems.forEach((item) => {
+          productList.appendChild(item);
+        });
+      });
+
+      // TOPページからカテゴリーを指定
+      const params = new URLSearchParams(window.location.search);
+      const selectedCategory = params.get("category");
+
+      const validCategories = [
+        "all",
+        "living",
+        "dining",
+        "toilet",
+        "care",
+        "toy",
+      ];
+
+      filterProducts(
+        validCategories.includes(selectedCategory) ? selectedCategory : "all"
+      );
+    </script>
+    <script src="./js/common.js"></script>
+  </body>
+</html>
