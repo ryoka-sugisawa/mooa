@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>FAQ | MOOA</title>
+  </head>
+
+  <body>
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header class="header">
+      <div class="header-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <!-- ハンバーガーメニュー -->
+
+        <button
+          type="button"
+          class="hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html" aria-current="page">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#">
+          <img src="./images/6122.png" alt="アカウント" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="./shop.html">
+          <img src="./images/1320.png" alt="商品を探す" />
+        </a>
+        <a href="./cart.html">
+          <img src="./images/1483.png" alt="カート" />
+        </a>
+      </div>
+    </header>
+
+    <!-- =========================
+         MAIN
+    ========================= -->
+
+    <main class="faq-page">
+      <!-- ページタイトル -->
+
+      <section class="shop-heading">
+        <h1>FAQ</h1>
+        <p>よくある質問</p>
+      </section>
+
+      <!-- パンくずリスト -->
+
+      <div class="shop-breadcrumb">
+        <a href="./index.html">HOME</a>
+        <span> / </span>
+        <span>FAQ</span>
+      </div>
+
+      <div class="faq-container">
+        <!-- ご案内 -->
+
+        <section class="faq-intro">
+          <h2>Frequently Asked Questions</h2>
+
+          <p>
+            お客様からよくいただくご質問をまとめました。<br />
+            お問い合わせの前に、ぜひご確認ください。
+          </p>
+        </section>
+
+        <!-- カテゴリーナビゲーション -->
+
+        <nav class="faq-navigation" aria-label="質問カテゴリー">
+          <a href="#faq-products">PRODUCTS</a>
+          <a href="#faq-shipping">SHIPPING</a>
+          <a href="#faq-order">ORDER</a>
+          <a href="#faq-other">OTHER</a>
+        </nav>
+
+        <!-- =========================
+                 01 商品について
+            ========================= -->
+
+        <section class="faq-section" id="faq-products">
+          <div class="faq-section-heading">
+            <h2>01 / PRODUCTS</h2>
+            <p>商品について</p>
+          </div>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                商品のサイズやカラーはどこで確認できますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                商品のカラーや特徴は、各商品詳細ページにて
+                ご確認いただけます。サイズなどの詳細については、
+                お問い合わせフォームよりご相談ください。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                売り切れ商品の再入荷はありますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                再入荷の予定は商品によって異なります。
+                詳細につきましては、お問い合わせください。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                商品画像と実際の色味は同じですか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                ご使用のモニターや照明環境によって、
+                実際の商品と色味が異なって見える場合がございます。
+              </p>
+            </div>
+          </details>
+        </section>
+
+        <!-- =========================
+                 02 配送・送料について
+            ========================= -->
+
+        <section class="faq-section" id="faq-shipping">
+          <div class="faq-section-heading">
+            <h2>02 / SHIPPING</h2>
+            <p>配送・送料について</p>
+          </div>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question"> 送料はいくらですか？ </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                送料は全国一律550円（税込）です。 商品合計10,000円（税込）以上の
+                お買い上げで送料無料となります。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                注文してから何日で発送されますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                通常、ご注文から2〜5営業日以内に発送いたします。
+                ご注文状況や配送地域によって、
+                お届けまでの日数が異なる場合がございます。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question"> 海外への配送は可能ですか？ </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                現在は日本国内への配送のみ対応しております。
+                海外への配送は承っておりません。
+              </p>
+            </div>
+          </details>
+        </section>
+
+        <!-- =========================
+                 03 ご注文・返品について
+            ========================= -->
+
+        <section class="faq-section" id="faq-order">
+          <div class="faq-section-heading">
+            <h2>03 / ORDER &amp; RETURNS</h2>
+            <p>ご注文・返品について</p>
+          </div>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                注文内容の変更やキャンセルはできますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                商品発送前の場合は、 お問い合わせフォームよりご相談ください。
+                発送後の変更・キャンセルはお受けできません。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question"> 返品・交換はできますか？ </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                商品の不良や誤配送があった場合は、
+                商品到着後7日以内にお問い合わせください。
+                お客様都合による返品・交換については、
+                原則としてお受けしておりません。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                実際に商品を購入することはできますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                MOOAはポートフォリオ用に制作された 架空のECサイトです。
+                カート機能はお試しいただけますが、
+                実際のご購入・決済はできません。
+              </p>
+            </div>
+          </details>
+        </section>
+
+        <!-- =========================
+                 04 その他
+            ========================= -->
+
+        <section class="faq-section" id="faq-other">
+          <div class="faq-section-heading">
+            <h2>04 / OTHER</h2>
+            <p>その他</p>
+          </div>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                お気に入り機能はどのように使いますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                商品詳細ページのハートボタンを押すと、
+                お気に入りに登録できます。 画面右上のハートアイコンから
+                登録した商品をご確認いただけます。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">Q.</span>
+              <span class="faq-question">
+                お気に入りやカートの商品は保存されますか？
+              </span>
+              <span class="faq-toggle"></span>
+            </summary>
+
+            <div class="faq-answer">
+              <span class="faq-a">A.</span>
+              <p>
+                ご利用のブラウザに保存されます。
+                ブラウザのデータを削除した場合や、
+                別の端末・ブラウザを使用した場合は、
+                保存内容が引き継がれないことがあります。
+              </p>
+            </div>
+          </details>
+        </section>
+
+        <!-- =========================
+                 CONTACTへの導線
+            ========================= -->
+
+        <section class="faq-contact">
+          <h2>Need more help?</h2>
+
+          <h3>お探しの回答が見つからない場合</h3>
+
+          <p>
+            ご不明な点がございましたら、<br />
+            お気軽にお問い合わせください。
+          </p>
+
+          <a href="./contact.html" class="faq-contact-btn"> CONTACT → </a>
+        </section>
+
+        <p class="faq-demo-note">
+          ※配送・送料・返品条件などは、架空のECサイトとしての設定です。
+          実際の商品販売は行っておりません。
+        </p>
+      </div>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+        <p>猫と暮らす、心地よい余白。</p>
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-sns">
+        <a href="#">
+          <img src="./images/insta icon.png" alt="Instagram" />
+        </a>
+        <a href="#">
+          <img src="./images/x icon.png" alt="X" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#">
+          <img src="./images/yajirushi.png" alt="ページ上部へ" />
+        </a>
+      </div>
+    </footer>
+    <script src="./js/common.js"></script>
+  </body>
+</html>

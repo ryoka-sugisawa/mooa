@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>CART | MOOA</title>
+  </head>
+
+  <body>
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header class="header">
+      <div class="header-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <!-- ハンバーガーメニュー -->
+
+        <button
+          type="button"
+          class="hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#">
+          <img src="./images/6122.png" alt="アカウント" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="./shop.html">
+          <img src="./images/1320.png" alt="商品を探す" />
+        </a>
+        <a href="./cart.html" aria-current="page">
+          <img src="./images/1483.png" alt="カート" />
+        </a>
+      </div>
+    </header>
+
+    <!-- =========================
+         MAIN
+    ========================= -->
+
+    <main class="cart-page">
+      <!-- ページタイトル -->
+
+      <section class="shop-heading">
+        <h1>CART</h1>
+        <p>ショッピングカート</p>
+      </section>
+
+      <!-- パンくずリスト -->
+
+      <div class="shop-breadcrumb">
+        <a href="./index.html">HOME</a>
+        <span> / </span>
+        <span>CART</span>
+      </div>
+
+      <div class="cart-container">
+        <!-- カートが空の場合 -->
+
+        <section class="cart-empty" id="cart-empty" hidden>
+          <img src="./images/1483.png" alt="" />
+
+          <h2>YOUR CART IS EMPTY</h2>
+
+          <p>カートに商品が入っていません。</p>
+
+          <a href="./shop.html" class="cart-continue-btn"> SHOP NOW → </a>
+        </section>
+
+        <!-- カートに商品がある場合 -->
+
+        <div class="cart-layout" id="cart-layout" hidden>
+          <!-- 商品一覧 -->
+
+          <section class="cart-products">
+            <div class="cart-list-heading">
+              <div>
+                <h2>SHOPPING CART</h2>
+                <p id="cart-count"></p>
+              </div>
+
+              <span>SUBTOTAL / 小計</span>
+            </div>
+
+            <div id="cart-items"></div>
+
+            <a href="./shop.html" class="cart-continue-btn">
+              ← お買い物を続ける
+            </a>
+          </section>
+
+          <!-- 注文内容 -->
+
+          <aside class="cart-summary">
+            <h2>ORDER SUMMARY</h2>
+            <p class="cart-summary-subtitle">ご注文内容</p>
+
+            <div class="cart-summary-row">
+              <span>商品合計</span>
+              <span id="cart-subtotal">￥0</span>
+            </div>
+
+            <div class="cart-summary-row">
+              <span>送料</span>
+              <span id="cart-shipping">￥0</span>
+            </div>
+
+            <p class="cart-shipping-note" id="shipping-note"></p>
+
+            <div class="cart-total">
+              <p>合計（税込）</p>
+              <strong id="cart-total">￥0</strong>
+            </div>
+
+            <button type="button" class="cart-checkout-btn" id="checkout-btn">
+              CHECKOUT →
+              <span>ご購入手続きへ</span>
+            </button>
+
+            <p class="cart-message" id="cart-message" aria-live="polite"></p>
+
+            <p class="cart-demo-note">
+              ※こちらは架空のECサイトです。<br />
+              実際の購入・決済はできません。
+            </p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="./index.html">
+          <img src="./images/mooalogo.png" alt="MOOA" />
+        </a>
+        <p>猫と暮らす、心地よい余白。</p>
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li><a href="./about.html">ABOUT</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-sns">
+        <a href="#">
+          <img src="./images/insta icon.png" alt="Instagram" />
+        </a>
+        <a href="#">
+          <img src="./images/x icon.png" alt="X" />
+        </a>
+        <a href="./favorites.html">
+          <img src="./images/8760.png" alt="お気に入り" />
+        </a>
+        <a href="#">
+          <img src="./images/yajirushi.png" alt="ページ上部へ" />
+        </a>
+      </div>
+    </footer>
+
+    <script src="./js/cart.js"></script>
+    <script src="./js/common.js"></script>
+  </body>
+</html>
